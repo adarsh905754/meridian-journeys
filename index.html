@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meridian Journeys – Small-group trips, planned slowly</title>
+<meta name="description" content="Small-group trips to six places, with local guides and honest pricing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header class="nav"><a class="logo" href="#top">Meridian</a>
+<button class="menu" aria-label="Menu" aria-expanded="false">Menu</button>
+<nav><a href="#trips">Trips</a><a href="#planner">Price a trip</a><a href="#how">How it works</a><a class="btn sm" href="#contact">Enquire</a></nav></header>
+<main id="top">
+<section class="hero"><div><h1>Arrive slowly. Leave knowing the place.</h1>
+<p>Groups of 8 or fewer, local guides, and a free afternoon every day. Six trips for the year ahead.</p>
+<a class="btn" href="#trips">Browse trips</a> <a class="btn ghost" href="#planner">Price a trip</a></div>
+<svg class="sun" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="170" r="110" fill="#f5a524"/><path d="M0 250 Q100 190 200 250 T400 250 V400H0Z" fill="#12355b"/><path d="M0 300 Q100 250 200 300 T400 300 V400H0Z" fill="#1d5c8f"/><path d="M0 350 Q100 310 200 350 T400 350 V400H0Z" fill="#7fb7d9"/></svg></section>
+
+<section id="trips"><h2>Where we're going</h2>
+<div class="chips" role="group" aria-label="Filter trips"><button class="on" data-f="all">All</button><button data-f="city">Cities</button><button data-f="wild">Wild places</button><button data-f="food">Food</button></div>
+<div class="grid" id="grid"></div></section>
+
+<section id="planner" class="band"><div class="wrap2"><div><h2>Price your trip</h2><p>Illustrative estimates in USD, with flights not included. This demo does not book trips or take payments.</p></div>
+<form id="calc" onsubmit="return false"><label>Trip<select id="dest"></select></label>
+<label>Travellers <input id="pax" type="number" min="1" max="8" value="2"></label>
+<label>Room <select id="room"><option value="1">Shared twin</option><option value="1.35">Private room</option></select></label>
+<div class="out" aria-live="polite"><span>Estimated total</span><strong id="total">–</strong><small id="per"></small></div></form></div></section>
+
+<section id="how"><h2>How it works</h2><ol class="steps">
+<li><b>Choose a trip.</b> Each has fixed dates and 8 places.</li>
+<li><b>Hold your place.</b> Pay 20% now, the rest 60 days before.</li>
+<li><b>Meet your guide.</b> A video call a week before you fly.</li>
+<li><b>Travel.</b> We handle the rooms, trains and tables.</li></ol></section>
+
+<section id="contact" class="band dark"><div class="wrap2"><div><h2>Ask us anything</h2><p>This sample contact form does not send or save messages.</p></div>
+<form id="enq"><label>Name <input name="n" required></label><label>Email <input type="email" name="e" required></label><label>Message <textarea name="m" rows="4" required></textarea></label><button class="btn">Preview enquiry</button><p id="ok" role="status"></p></form></div></section>
+</main>
+<footer><span>© 2026 Meridian Journeys · Sample USD prices</span><span>Demo only · No bookings, payments or messages are processed</span></footer>
+<script src="assets/app.js"></script></body></html>
